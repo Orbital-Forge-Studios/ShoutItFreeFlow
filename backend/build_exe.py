@@ -102,9 +102,6 @@ def main():
 
     add_data_args = [
         f"{static_src_dir};static",
-        f"{assets_src_dir};assets",
-        f"{bin_src_dir};bin",
-        f"{models_src_dir};models",
     ]
 
     exe_name = "ShoutItFreeFlow"
@@ -136,6 +133,8 @@ def main():
             print(f"\nPyInstaller exited with non-zero code: {e.code}")
             sys.exit(e.code)
     except Exception as e:
+        import traceback
+        traceback.print_exc()
         print(f"\nPyInstaller run crashed: {e}")
         sys.exit(1)
         
