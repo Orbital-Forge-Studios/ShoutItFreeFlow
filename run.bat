@@ -1,0 +1,3 @@
+@echo off
+echo Starting Shout It Free Flow...
+.\backend\venv\Scripts\python.exe backend/engine.py

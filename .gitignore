@@ -1,0 +1,41 @@
+# User data & logs
+backend/settings.json
+backend/history.json
+backend/dictionary.json
+backend/snippets.json
+backend/scratchpad.json
+backend/engine.log
+backend/*.log
+
+# Python environment & cache
+backend/venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+
+# Backend generated build folders
+backend/build/
+backend/dist/
+backend/static/
+
+# Large binaries / models (keep locally for release packaging, don't track in git)
+backend/bin/
+backend/models/
+
+# Release artifacts
+*.exe
+*.zip
+*.spec
+!backend/ShoutItFreeFlow.spec
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
